@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five accessibility fixes I made in Para · Small Fixes</title>
+<meta name="description" content="Colour alone, small text, hidden focus. Five before-and-after changes from my own checklist.">
+<meta property="og:title" content="Five accessibility fixes I made in Para · Small Fixes">
+<meta property="og:description" content="Colour alone, small text, hidden focus. Five before-and-after changes from my own checklist.">
+<meta property="og:image" content="media/screens/dark-home.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap head-row">
+    <a class="brand" href="../../">Small Fixes</a>
+    <nav aria-label="Main"><a href="../../">Home</a><a href="../../articles/" aria-current="page">Articles</a><a href="../../pr/">PR</a><a href="../../video/">Video</a><a href="../../stories/">Stories</a><a href="../../visuals/">Visuals</a><a href="../../about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap prose post article">
+<p class="tag"><time datetime="2026-12-25">25 December 2026</time> · <a href="../../articles/">Article</a> · Notes</p>
+<h1>Five accessibility fixes I made in Para</h1>
+<p class="summary">Colour alone, small text, hidden focus. Five before-and-after changes from my own checklist.</p>
+
+<p>For the Para project I had to check the design against WCAG 2.2 level AA. That is a long list of rules about contrast, text, focus and more. I did not learn all of it. I took five problems I found in my own screens and fixed them. Here they are.</p>
+
+<h2>1. A progress bar that only used colour</h2>
+<p><strong>Before:</strong> on the Grades screen, the three parts of the score bar (first attestation, second attestation, final) were different only by colour. A person who cannot tell the colours apart sees one long bar.<br>
+<strong>After:</strong> each part and each row of the legend has the same number: 1, 2, 3.</p>
+
+<h2>2. The goal switch</h2>
+<p><strong>Before:</strong> you choose a target of 50, 70 or 90 points. The chosen one was shown by fill and colour only.<br>
+<strong>After:</strong> a tick sits next to the chosen goal.</p>
+
+<h2>3. A picture without words</h2>
+<p><strong>Before:</strong> the home screen had a day ruler, a bar with hour marks, with no text version.<br>
+<strong>After:</strong> I removed it. The "Next class" card says in words what is next (time, room) and what comes later today.</p>
+
+<h2>4. A focus ring you cannot see</h2>
+<p><strong>Before:</strong> when you move with a keyboard, an orange ring marks where you are. On the light background it was too weak.<br>
+<strong>After:</strong> a dark purple ring with a white ring inside it.</p>
+
+<h2>5. Larger text cut the screen</h2>
+<p><strong>Before:</strong> with the phone text size set to large, the bottom of Home was cut off.<br>
+<strong>After:</strong> the content area scrolls.</p>
+
+<h2>Other small rules I follow</h2>
+<p>Buttons and tap targets are at least 44 by 44 pixels. Every status has a word ("Due", "Paid"), not only a colour. Icon-only buttons have a name for screen readers. Animations have an instant version for people who set "reduce motion".</p>
+
+<h2>What I checked and what I did not</h2>
+<p>I ran automatic checks on the HTML prototype. The lowest text contrast was 5.48 to 1. The minimum for normal text is 4.5 to 1. I also checked tap sizes.</p>
+<p>I did <strong>not</strong> test with a screen reader on a real phone, and I did not test the dark theme or large text with users. So this is a first pass, not a certificate. If someone with real experience of assistive tools looks at Para, I expect they will find more.</p>
+
+</article>
+<aside class="wrap more"><h2>More article posts</h2><ul class="rows"><li class="row">
+  <a class="thumb" href="../../posts/walk-slower/" tabindex="-1" aria-hidden="true"><img src="../../media/photos/curve-sign.jpg" alt="" loading="lazy" class=""></a>
+  <div>
+    <p class="tag"><time datetime="2026-12-25">25 December 2026</time> · Article · Outdoors</p>
+    <h3><a href="../../posts/walk-slower/">Walk slower</a></h3>
+    <p>Notes from a walk in the mountains near Almaty, and why I try to keep the same pace in study.</p>
+  </div>
+</li>
+<li class="row">
+  <a class="thumb" href="../../posts/my-session-dropped-again/" tabindex="-1" aria-hidden="true"><img src="../../media/covers/session.png" alt="" loading="lazy" class=""></a>
+  <div>
+    <p class="tag"><time datetime="2026-12-24">24 December 2026</time> · Article · Tech</p>
+    <h3><a href="../../posts/my-session-dropped-again/">My session dropped again</a></h3>
+    <p>Two small things in Platonus that cost me time, and the small fixes I would try first.</p>
+  </div>
+</li></ul><p><a href="../../">All posts</a></p></aside>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Small Fixes. Written and made by Aitbay Mukhammedali, 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
