@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I made the Telegram cards · Student Dev Notes</title>
+<meta name="description" content="The steps I used to make five cards and one infographic: the size, the fonts, and where the numbers came from.">
+<link rel="canonical" href="https://kaosustuff.github.io/small-fixes/posts/how-i-made-the-carousel/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="Student Dev Notes">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How I made the Telegram cards · Student Dev Notes">
+<meta property="og:description" content="The steps I used to make five cards and one infographic: the size, the fonts, and where the numbers came from.">
+<meta property="og:url" content="https://kaosustuff.github.io/small-fixes/posts/how-i-made-the-carousel/">
+<meta property="og:image" content="https://kaosustuff.github.io/small-fixes/media/visuals/carousel-1.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How I made the Telegram cards","description":"The steps I used to make five cards and one infographic: the size, the fonts, and where the numbers came from.","datePublished":"2026-12-25","dateModified":"2026-12-25","inLanguage":"en","author":{"@type":"Person","name":"Aitbay Mukhammedali"},"publisher":{"@type":"Person","name":"Aitbay Mukhammedali"},"image":"https://kaosustuff.github.io/small-fixes/media/visuals/carousel-1.png","mainEntityOfPage":"https://kaosustuff.github.io/small-fixes/posts/how-i-made-the-carousel/","keywords":"Design, Telegram, Process"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap head-row">
+    <a class="brand" href="../../">Student Dev Notes</a>
+    <nav aria-label="Main"><a href="../../">Home</a><a href="../../articles/" aria-current="page">Articles</a><a href="../../pr/">PR</a><a href="../../video/">Video</a><a href="../../stories/">Stories</a><a href="../../visuals/">Visuals</a><a href="../../about/">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap prose post article">
+<p class="tag"><time datetime="2026-12-25">25 December 2026</time> · <a href="../../articles/">Article</a> · <a href="../../topic/design/">Design</a> · extra</p>
+<h1>How I made the Telegram cards</h1>
+<p class="summary">The steps I used to make five cards and one infographic: the size, the fonts, and where the numbers came from.</p>
+
+<p>I made the five Telegram cards and the survey infographic with code and no design program. This post describes what I did, step by step, so it is clear where each part comes from.</p>
+
+<h2>The words first</h2>
+<p>For each card I wrote one idea in one or two lines, before I thought about the look. The ideas come from the survey of seven students. For example, "Stay signed in" comes from the three answers about dropped sessions. If I could not point to an answer, the card did not go in.</p>
+
+<h2>The size</h2>
+<p>The cards are 1080 by 1350 pixels. That is a 4 to 5 shape, which fills a phone screen well in a Telegram album. The cover images for the posts are 1200 by 750.</p>
+
+<h2>The look</h2>
+<p>I used the same two fonts as this blog, Source Serif 4 for the big line and Source Sans 3 for the small text. The background is the off-white of the site, and the first card is dark green. Each card has one headline, one sentence and one small footer. There are no icons or pictures on them.</p>
+
+<h2>How I produced the files</h2>
+<p>Each card is a small HTML page. A script fills in the text and takes a screenshot of each page with headless Chrome, so I get a PNG at the exact size. The infographic is a hand-written SVG file, and I made its PNG the same way. I like that I can change a word and run the script again.</p>
+
+<h2>What went wrong</h2>
+<p>In my first infographic the small notes ran into the next row, and the text was too close to the lines. I made the rows taller and the notes wider, and I moved the notes under the circles. I also found that the carousel needed five cards for four fixes, because the first card is the intro.</p>
+<p>The results are here: <a href="../../posts/carousel-four-small-fixes/">the carousel</a> and <a href="../../posts/survey-infographic/">the infographic</a>.</p>
+
+<div class="after">
+<p class="tags">Tags: <a href="../../tags/design/">Design</a> <a href="../../tags/telegram/">Telegram</a> <a href="../../tags/process/">Process</a></p>
+<p class="cta">Next post: <a href="../../posts/carousel-four-small-fixes/">Carousel: four small fixes</a>.</p>
+</div>
+</article>
+<aside class="wrap more" aria-labelledby="rel-h"><h2 id="rel-h">Related posts</h2><ul class="rows"><li class="row">
+  <a class="thumb" href="../../posts/carousel-four-small-fixes/" tabindex="-1"><img src="../../media/visuals/carousel-1.png" alt="First card of the carousel: Four small fixes" loading="lazy" class=""></a>
+  <div>
+    <p class="tag"><time datetime="2026-12-25">25 December 2026</time> · Visual · Tech</p>
+    <h3><a href="../../posts/carousel-four-small-fixes/">Carousel: four small fixes</a></h3>
+    <p>Five cards for Telegram: an intro and four small changes that match what students said.</p>
+  </div>
+</li>
+<li class="row">
+  <a class="thumb" href="../../posts/fonts-and-colours-for-this-blog/" tabindex="-1"><img src="../../media/covers/palette-card.png" alt="Text card: Two fonts. Two greens. 19 pixels." loading="lazy" class=""></a>
+  <div>
+    <p class="tag"><time datetime="2026-12-25">25 December 2026</time> · Article · Design · extra</p>
+    <h3><a href="../../posts/fonts-and-colours-for-this-blog/">Two fonts, two greens: why this blog looks the way it does</a></h3>
+    <p>The reasons behind the fonts, colours and text size on this blog, and the different choices I made in Para.</p>
+  </div>
+</li>
+<li class="row">
+  <a class="thumb" href="../../posts/five-accessibility-fixes-in-para/" tabindex="-1"><img src="../../media/screens/dark-home.png" alt="Para home screen in dark theme" loading="lazy" class="top"></a>
+  <div>
+    <p class="tag"><time datetime="2026-12-25">25 December 2026</time> · Article · Notes</p>
+    <h3><a href="../../posts/five-accessibility-fixes-in-para/">Five accessibility problems I found in my own screens</a></h3>
+    <p>Colour alone, small text, a weak focus ring. Five before-and-after changes from my own WCAG checklist.</p>
+  </div>
+</li></ul><p><a href="../../">All posts</a></p></aside>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Student Dev Notes. Written and made by Aitbay Mukhammedali, 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
