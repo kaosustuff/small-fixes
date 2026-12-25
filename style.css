@@ -109,3 +109,4 @@ blockquote { margin: 18px 0; padding: 4px 18px; border-left: 3px solid var(--acc
 .after p { margin: .4em 0; }
 .tags a { display: inline-block; margin: 0 6px 4px 0; padding: 1px 10px; border: 1px solid var(--line); border-radius: 14px; font-size: .9rem; text-decoration: none; background: var(--card); }
 .tags a:hover { border-color: var(--accent); }
+figure.poster { max-width: 420px; } figure.poster img { border: 1px solid var(--line); }
